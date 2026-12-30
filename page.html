@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="%%POLICY%%">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>充值工作台 · 本机核对与模拟办理</title>
+<link rel="icon" href="data:,">
+<style>%%CSS%%</style>
+</head><body>
+<header class="bar"><div class="bar-inner frame"><div class="brand">%%LOGO%%充值工作台</div><nav><button data-act="cards">银行卡</button><button data-act="records">办理记录</button><button class="minor" data-act="reset">重新开始</button></nav></div></header>
+<div class="note frame"><span class="pill blue">交互预览</span>　绑卡、支付和订阅均为模拟，不会扣款</div>
+<main class="frame">
+<div id="tools"></div>
+<ol class="progress" aria-label="办理进度"></ol>
+<div class="grid"><section class="panel work">
+<div id="title" class="section-heading" aria-live="polite"></div>
+<div id="review"></div>
+<div id="flow"></div>
+</section><aside class="panel summary"></aside></div>
+</main>
+<template id="privacy"><iframe title="个人资料本机筛选" sandbox="allow-scripts" allow="clipboard-read 'none'; clipboard-write 'none'" referrerpolicy="no-referrer" srcdoc="%%PANEL%%"></iframe></template>
+<noscript>请启用 JavaScript。</noscript>
+<script>%%CODE%%</script></body></html>

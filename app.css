@@ -455,3 +455,27 @@ dialog.drawer{height:100dvh;max-height:100dvh;border-radius:20px 0 0 20px;margin
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
+.sheet{background:#f5f8fc;padding:18px;border-radius:12px;margin:20px 0;display:grid;gap:16px}.statline b{font-size:14px;text-align:right;color:#253450;overflow-wrap:anywhere}.plans{margin-top:14px}.plan{font-size:clamp(13px,1.4vw,17px);white-space:normal}.bar-inner{height:auto;min-height:68px;flex-wrap:wrap;padding:12px 0}nav{gap:16px}.note{text-align:center;font-size:13px;color:#566783;margin:18px auto}.summary{min-height:360px}main{padding-bottom:48px}@media(max-width:600px){.plan{padding:6px}.plan .radio{display:none}.sheet{padding:12px}.brand{font-size:17px}.bar-inner{gap:8px}nav{gap:10px}}
+.plans:has(>:nth-child(2):last-child){grid-template-columns:1fr 1fr}
+.plans:has(>:nth-child(2):last-child) .plan{white-space:normal}
+#review iframe{display:block;border:0;width:100%;height:211px}
+#review[hidden]{display:none}
+.progress{margin:27px 0}
+#title{margin-bottom:17px}
+.rule{margin:19px 0}
+.summary .bottom{padding-top:17px}
+.summary h2{margin-bottom:15px}
+#flow .plan{height:69px}
+#flow .sheet+.minor{padding:8px 0}
+.brand svg{width:34px;height:34px}
+@media(max-width:780px){
+ #review iframe{height:224px}
+ .summary{min-height:0}
+ .summary .info{padding:14px 0}
+ .summary .info .statline:not(:first-child){display:none}
+ .summary h2{display:none}
+ .summary .bottom{border:none;padding-top:0}
+ .progress{margin:19px 0}
+ .note{margin:14px auto;font-size:12px}
+ #flow .plan{height:56px}
+}
